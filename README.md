@@ -9,7 +9,7 @@ Este curso de poco más de 1 hora introduce a chicos y chicas al mundo de la pro
 - **Duración total**: ~79 minutos
 - **Publico objetivo**: Estudiantes de secundaria sin ninguna experiencia previa en programación o conocimientos en Java.
 - **Prerrequisitos**: Habilidad básica para usar un navegador web y teclado.
-- **Herramientas necesarias**: ¡Solo un navegador web actualizado! (Google Chrome, Mozilla Firefox, Safari o Microsoft Edge) y acceso a internet para interactuar con [JDoodle](https://www.jdoodle.com/).
+- **Herramientas necesarias**: ¡Solo un navegador web actualizado! (Google Chrome, Mozilla Firefox, Safari o Microsoft Edge) y acceso a internet para interactuar con [https://www.jdoodle.com](https://www.jdoodle.com).
 - **Repositorio con el codigo fuente**: [https://github.com/axiora-upc/java-fundamentals-course-axiora](https://github.com/axiora-upc/java-fundamentals-course-axiora)
 - **Lista de reproducción en Youtube**: [https://www.youtube.com/playlist?list=PLvvnRKSsQU6oPmyFCalDrlQGemWa2kg8T](https://www.youtube.com/playlist?list=PLvvnRKSsQU6oPmyFCalDrlQGemWa2kg8T)
 
@@ -17,53 +17,53 @@ Este curso de poco más de 1 hora introduce a chicos y chicas al mundo de la pro
 
 A continuación, se presenta la ruta de aprendizaje diseñada especialmente para estudiantes de 12 a 17 años sin conocimientos previos en programación. Cada lección utiliza analogías cotidianas para hacer que los conceptos de Java sean más fáciles de comprender y recordar.
 
-### Lección 1: ¡Hola Java y tus primeras herramientas!
+### Lección 1: Introducción a Java, variables y operadores
 - **Duración**: ~14 minutos
 - **Temas Clave**: Introducción a Java, variables, tipos de datos y operadores.
 - **Enfoque Didáctico y Analogía**: En esta primera lección conocerás a Java, uno de los lenguajes de programación más populares del mundo. Lo veremos como un "traductor universal" que nos permite comunicarnos con la computadora. Además, aprenderás a utilizar variables, imaginándolas como cajas de mudanza etiquetadas donde podemos guardar números, palabras y otros datos importantes. Finalmente, descubrirás cómo los operadores nos ayudan a realizar cálculos y trabajar con la información almacenada.
-- **Enlace al Video**: [Ver Lección 1 en YouTube](https://youtu.be/tx4HS4aTvXU)
+- **Enlace a la Lección**: [https://youtu.be/tx4HS4aTvXU](https://youtu.be/tx4HS4aTvXU)
 
-### Lección 2: Tomando el control de tu código
+### Lección 2: Estructuras de control y toma de decisiones
 - **Duración**: ~11 minutos
 - **Temas Clave**: Sentencias condicionales `if-else` y bucles `for` y `while`.
 - **Enfoque Didáctico y Analogía**: Aprenderás a tomar decisiones dentro de tus programas mediante las estructuras `if-else`, que funcionan como un semáforo capaz de indicar cuándo avanzar o detenerse. También conocerás los bucles, comparándolos con una pista de atletismo. El bucle `for` será ideal cuando sabemos exactamente cuántas vueltas debemos dar, mientras que el bucle `while` nos permitirá continuar repitiendo una acción mientras se cumpla una determinada condición.
-- **Enlace al Video**: [Ver Lección 2 en YouTube](https://youtu.be/cSk6qLYG7OQ)
+- **Enlace a la Lección**: [https://youtu.be/cSk6qLYG7OQ](https://youtu.be/cSk6qLYG7OQ)
 
-### Lección 3: Cajas de herramientas y comunicación
+### Lección 3: Métodos, parámetros y entrada de datos
 - **Duración**: ~7 minutos
 - **Temas Clave**: Métodos, parámetros y entrada de datos con Scanner.
 - **Enfoque Didáctico y Analogía**: En esta lección descubrirás cómo reutilizar código mediante métodos, los cuales serán presentados como máquinas expendedoras. Introduciremos una "moneda" en forma de parámetro, la máquina realizará su trabajo y finalmente obtendremos un resultado. Además, utilizaremos Scanner para permitir que el usuario interactúe con nuestros programas e introduzca información desde el teclado.
-- **Enlace al Video**: [Ver Lección 3 en YouTube](https://youtu.be/ojiSXtQb5rk)
+- **Enlace a la Lección**: [https://youtu.be/ojiSXtQb5rk](https://youtu.be/ojiSXtQb5rk)
 
-### Lección 4: El Arquitecto: Introducción a la Programación Orientada a Objetos
+### Lección 4: Introducción a la Programación Orientada a Objetos
 - **Duración**: ~13 minutos
 - **Temas Clave**: Clases, objetos y constructores.
 - **Enfoque Didáctico y Analogía**: La Programación Orientada a Objetos puede parecer complicada, pero la entenderemos mediante una analogía muy sencilla. Una clase será el plano arquitectónico de una casa, mientras que un objeto representará la casa ya construida. Los constructores actuarán como los obreros encargados de convertir ese plano en una estructura real y funcional.
-- **Enlace al Video**: [Ver Lección 4 en YouTube](https://youtu.be/CcMNnUxjlps)
+- **Enlace a la Lección**: [https://youtu.be/CcMNnUxjlps](https://youtu.be/CcMNnUxjlps)
 
-### Lección 5: Protegiendo tus datos
+### Lección 5: Encapsulación y protección de datos
 - **Duración**: ~6 minutos
 - **Temas Clave**: Encapsulación, getters, setters e instanciación.
 - **Enfoque Didáctico y Analogía**: En este video aprenderás a proteger la información de tus programas mediante la encapsulación. Imaginaremos las variables privadas como el dinero guardado dentro de la bóveda de un banco. Para acceder a ellas, utilizaremos los getters y setters, que funcionarán como cajeros automáticos autorizados para depositar o retirar información de manera segura.
-- **Enlace al Video**: [Ver Lección 5 en YouTube](https://youtu.be/UGXshbQuT28)
+- **Enlace a la Lección**: [https://youtu.be/UGXshbQuT28](https://youtu.be/UGXshbQuT28)
 
-### Lección 6: Almacenando multitudes
+### Lección 6: Uso de arrays y cadenas de texto (Strings)
 - **Duración**: ~5 minutos
 - **Temas Clave**: Arrays y cadenas de texto (Strings).
 - **Enfoque Didáctico y Analogía**: Descubrirás cómo almacenar varios elementos utilizando arrays. Los compararemos con los casilleros numerados de un gimnasio, donde cada posición tiene un número específico y permite encontrar rápidamente el objeto que buscamos. También aprenderás a trabajar con Strings para almacenar y manipular texto.
-- **Enlace al Video**: [Ver Lección 6 en YouTube](https://youtu.be/MknpNGsmgDw)
+- **Enlace a la Lección**: [https://youtu.be/MknpNGsmgDw](https://youtu.be/MknpNGsmgDw)
 
-### Lección 7: Manos a la obra: Tu primer proyecto
+### Lección 7: Proyecto práctico: Sistema de registro de Estudiantes
 - **Duración**: ~14 minutos
 - **Temas Clave**: Desarrollo de un programa integrador.
 - **Enfoque Didáctico y Práctico**: Ha llegado el momento de reunir todo lo aprendido. Desarrollaremos un pequeño sistema de Registro de Estudiantes en tiempo real. Utilizaremos clases y objetos para representar a los estudiantes, Scanner para capturar información desde el teclado, arrays para almacenar los datos y bucles para mostrar toda la información registrada. Este proyecto permitirá comprender cómo trabajan juntos los distintos conceptos aprendidos durante el curso.
-- **Enlace al Video**: [Ver Lección 7 en YouTube](https://youtu.be/bA_0FfnQm-s)
+- **Enlace a la Lección**: [https://youtu.be/bA_0FfnQm-s](https://youtu.be/bA_0FfnQm-s)
 
-### Lección 8: El camino del experto
+### Lección 8: Buenas practicas de programación y errores comunes
 - **Duración**: ~9 minutos
 - **Temas Clave**: Buenas prácticas, camelCase y errores comunes.
 - **Enfoque Didáctico y Práctico**: Para cerrar el curso, conocerás algunos consejos fundamentales que utilizan los programadores en su día a día. Aprenderás la importancia de seguir la convención camelCase para nombrar variables y métodos, y descubrirás errores comunes como olvidar el punto y coma o encontrarte con el famoso NullPointerException, que entenderemos como intentar abrir una caja esperando encontrar algo dentro, pero descubrir que está vacía.
-- **Enlace al Video**: [Ver Lección 8 en YouTube](https://youtu.be/_VzH0iwiq2k)
+- **Enlace a la Lección**: [Ver Lección 8 en YouTube](https://youtu.be/_VzH0iwiq2k)
 
 ## Nota Final
 
