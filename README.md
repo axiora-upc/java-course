@@ -59,7 +59,7 @@ A continuación, se presenta la ruta de aprendizaje diseñada especialmente para
 - **Enfoque Didáctico y Práctico**: Ha llegado el momento de reunir todo lo aprendido. Desarrollaremos un pequeño sistema de Registro de Estudiantes en tiempo real. Utilizaremos clases y objetos para representar a los estudiantes, Scanner para capturar información desde el teclado, arrays para almacenar los datos y bucles para mostrar toda la información registrada. Este proyecto permitirá comprender cómo trabajan juntos los distintos conceptos aprendidos durante el curso.
 - **Enlace a la Lección**: [https://youtu.be/bA_0FfnQm-s](https://youtu.be/bA_0FfnQm-s)
 
-### Lección 8: Buenas practicas de programación y errores comunes
+### Lección 8: Buenas prácticas de programación y errores comunes
 - **Duración**: ~9 minutos
 - **Temas Clave**: Buenas prácticas, camelCase y errores comunes.
 - **Enfoque Didáctico y Práctico**: Para cerrar el curso, conocerás algunos consejos fundamentales que utilizan los programadores en su día a día. Aprenderás la importancia de seguir la convención camelCase para nombrar variables y métodos, y descubrirás errores comunes como olvidar el punto y coma o encontrarte con el famoso NullPointerException, que entenderemos como intentar abrir una caja esperando encontrar algo dentro, pero descubrir que está vacía.
