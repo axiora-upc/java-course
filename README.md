@@ -10,8 +10,10 @@ Este curso de poco más de 1 hora introduce a chicos y chicas al mundo de la pro
 - **Publico objetivo**: Estudiantes de secundaria sin ninguna experiencia previa en programación o conocimientos en Java.
 - **Prerrequisitos**: Habilidad básica para usar un navegador web y teclado.
 - **Herramientas necesarias**: ¡Solo un navegador web actualizado! (Google Chrome, Mozilla Firefox, Safari o Microsoft Edge) y acceso a internet para interactuar con [https://www.jdoodle.com](https://www.jdoodle.com).
-- **Repositorio con el codigo fuente**: [https://github.com/axiora-upc/java-fundamentals-course-axiora](https://github.com/axiora-upc/java-fundamentals-course-axiora)
-- **Lista de reproducción en Youtube**: [https://www.youtube.com/playlist?list=PLvvnRKSsQU6oPmyFCalDrlQGemWa2kg8T](https://www.youtube.com/playlist?list=PLvvnRKSsQU6oPmyFCalDrlQGemWa2kg8T)
+- **Repositorio con el codigo fuente**:  
+[https://github.com/axiora-upc/java-fundamentals-course-axiora](https://github.com/axiora-upc/java-fundamentals-course-axiora)
+- **Lista de reproducción en Youtube**:  
+[https://www.youtube.com/playlist?list=PLvvnRKSsQU6oPmyFCalDrlQGemWa2kg8T](https://www.youtube.com/playlist?list=PLvvnRKSsQU6oPmyFCalDrlQGemWa2kg8T)
 
 ## Secuencia de las Lecciones
 
@@ -63,7 +65,7 @@ A continuación, se presenta la ruta de aprendizaje diseñada especialmente para
 - **Duración**: ~9 minutos
 - **Temas Clave**: Buenas prácticas, camelCase y errores comunes.
 - **Enfoque Didáctico y Práctico**: Para cerrar el curso, conocerás algunos consejos fundamentales que utilizan los programadores en su día a día. Aprenderás la importancia de seguir la convención camelCase para nombrar variables y métodos, y descubrirás errores comunes como olvidar el punto y coma o encontrarte con el famoso NullPointerException, que entenderemos como intentar abrir una caja esperando encontrar algo dentro, pero descubrir que está vacía.
-- **Enlace a la Lección**: [Ver Lección 8 en YouTube](https://youtu.be/_VzH0iwiq2k)
+- **Enlace a la Lección**: [https://youtu.be/_VzH0iwiq2k](https://youtu.be/_VzH0iwiq2k)
 
 ## Nota Final
 
