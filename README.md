@@ -10,9 +10,9 @@ Este curso de poco más de 1 hora introduce a chicos y chicas al mundo de la pro
 - **Publico objetivo**: Estudiantes de secundaria sin ninguna experiencia previa en programación o conocimientos en Java.
 - **Prerrequisitos**: Habilidad básica para usar un navegador web y teclado.
 - **Herramientas necesarias**: ¡Solo un navegador web actualizado! (Google Chrome, Mozilla Firefox, Safari o Microsoft Edge) y acceso a internet para interactuar con [https://www.jdoodle.com](https://www.jdoodle.com).
-- **Repositorio con el codigo fuente**:  
+- **Repositorio con el código fuente**:  
 [https://github.com/axiora-upc/java-fundamentals-course-axiora](https://github.com/axiora-upc/java-fundamentals-course-axiora)
-- **Lista de reproducción en Youtube**:  
+- **Lista de reproducción en YouTube**:  
 [https://www.youtube.com/playlist?list=PLvvnRKSsQU6oPmyFCalDrlQGemWa2kg8T](https://www.youtube.com/playlist?list=PLvvnRKSsQU6oPmyFCalDrlQGemWa2kg8T)
 
 ## Secuencia de las Lecciones
